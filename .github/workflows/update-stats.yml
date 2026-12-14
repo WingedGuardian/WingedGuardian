@@ -25,6 +25,9 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+          # Empty = use the library bundled in the pinned action (lockfile-pinned),
+          # instead of the default "v2", which npm-installs the newest 2.x each run.
+          core_version: ""
 
       - name: Top languages card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
@@ -34,6 +37,9 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+          # Empty = use the library bundled in the pinned action (lockfile-pinned),
+          # instead of the default "v2", which npm-installs the newest 2.x each run.
+          core_version: ""
 
       - name: Commit cards
         run: |
