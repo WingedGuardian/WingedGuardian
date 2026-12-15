@@ -41,6 +41,23 @@ jobs:
           # instead of the default "v2", which npm-installs the newest 2.x each run.
           core_version: ""
 
+      - name: Streak card
+        # The streak service is often slower than GitHub's image proxy allows,
+        # so the card is fetched here and served from this repo. On any failure
+        # the previous card is kept.
+        run: |
+          url='https://streak-stats.demolab.com/?user=WingedGuardian&background=00000000&hide_border=true&ring=3FB6A8&fire=3FB6A8&currStreakLabel=3FB6A8&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&stroke=3D444D'
+          for attempt in 1 2 3; do
+            if curl -fsS --max-time 30 "$url" -o /tmp/streak.svg \
+               && grep -q '<svg' /tmp/streak.svg \
+               && grep -q 'Total Contributions' /tmp/streak.svg; then
+              mkdir -p profile && mv /tmp/streak.svg profile/streak.svg
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::warning::streak card fetch failed; keeping the previous card"
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"

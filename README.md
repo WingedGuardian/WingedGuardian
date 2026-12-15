@@ -67,7 +67,7 @@ Most of my other repos are components that fed into Genesis or spun out of it.
 <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
 <img src="./profile/top-langs.svg" height="170" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=WingedGuardian&background=00000000&hide_border=true&ring=3FB6A8&fire=3FB6A8&currStreakLabel=3FB6A8&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&stroke=3D444D" alt="Contribution streak" />
+<img src="./profile/streak.svg" alt="Contribution streak" />
 
 </div>
 
