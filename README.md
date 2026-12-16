@@ -71,12 +71,4 @@ Most of my other repos are components that fed into Genesis or spun out of it.
 
 </div>
 
-## Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/jaywin49)
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb6a8,50:1f3b57,100:0d1117&height=100&section=footer" width="100%" alt="" />
